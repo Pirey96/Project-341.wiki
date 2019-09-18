@@ -1,1 +1,1 @@
-- [How to](https://github.com/Pirey96/Project-341/wiki/How-to-use-git-and-github-in-our-project%3F)
+- [How to use git and github in our project](https://github.com/Pirey96/Project-341/wiki/How-to-use-git-and-github-in-our-project%3F)
