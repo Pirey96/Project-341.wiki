@@ -1,4 +1,4 @@
-### 1. Pirey/ve create a project repository, This is our public repository.
+### 1. Pirey've create a project repository, This is our public repository.
 ### 2. Other members use their account **Fork** this repository in github.
 ### 3. clone repository of yourselves to your local computer:
 ``git clone 'here is the URL of your repository'`` url has no quotation: ' '.
