@@ -1,1 +1,1 @@
-Welcome to SOEN341 project, group 5's github repository.
+- [How to](https://github.com/Pirey96/Project-341/wiki/How-to-use-git-and-github-in-our-project%3F)
