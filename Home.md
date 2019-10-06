@@ -4,4 +4,4 @@
 
  - [Meeting 1](https://github.com/Pirey96/Project-341/wiki/Meeting-1)
  - [Meeting 2](https://github.com/Pirey96/Project-341/wiki/Meeting-2)
- - [Meeting 3](https://github.com/Pirey96/Project-341/wiki/Meeting-%233)
+ - [Meeting 3](https://github.com/Pirey96/Project-341/wiki/Meeting-3)
