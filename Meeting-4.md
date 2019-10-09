@@ -14,7 +14,7 @@ Date: 2019-10-06 13:00pm
 
 ## Next meeting plan:
 Date: 2019-10-09
-Topic: Split features into operational tasks to be assigned to team member.
+Topic: Fix bug of different task.
 
 #### Team Review
-Three of members were present, one absent because of personal reason. The meeting took place on the 7th floor of H building. It was 90 min long.
+All of members were present, one absent because of personal reason. The meeting took place on the 7th floor of H building. It was 90 min long.
