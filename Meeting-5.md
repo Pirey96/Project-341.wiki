@@ -1,16 +1,21 @@
 # Team Meeting #5
 Date: 2019-10-09 6:00pm
 ## Goal
-- Go through Sprint 2 evaluation
-- Finish documentation
-- Testing tasks
+- Go through Sprint 2 evaluation.
+- Finish documentation.
+- Testing two main features.
+- Fix bugs.
 
 ## Outcome
-- Fix issue
+- Finished creating channels.
+- Finished chat in channels.
+- Fix issue 23.
+- Perfect documentation.
 
 ## Next meeting plan:
-Date: 2019-10-06
-Topic: Split features into operational tasks to be assigned to team member.
+Date: 2019-10-15
+Topic: 
+- Break user story 3 down into tasks.
 
 #### Team Review
-Three of members were present, one absent because of personal reason. The meeting took place on the 7th floor of H building. It was 90 min long.
+Four of members were present, one absent because of personal reason. The meeting took place on the 7th floor of H building. It was 120 min long.
