@@ -4,13 +4,9 @@ Date: 2019-10-09 6:00pm
 - Go through Sprint 2 evaluation
 - Finish documentation
 - Testing tasks
-- UI draft design
 
 ## Outcome
-- Decide to implement two core features for sprint2: creating channels and chatting in channels.
-- Break down two main features into tasks.
-- Alex did a tutorial of React frame work.
-- Design a draft of main page
+- Fix issue
 
 ## Next meeting plan:
 Date: 2019-10-06
