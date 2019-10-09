@@ -18,6 +18,7 @@ Date: 2019-10-06 13:00pm
 
 ## Next meeting plan:
 Date: 2019-10-09
+
 Topic: 
 - Fix bug of different task.
 - Go through sprint 2 evaluations.
