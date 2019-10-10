@@ -24,4 +24,4 @@ Topic:
 - Go through sprint 2 evaluations.
 
 #### Team Review
-All of members were present, one absent because of personal reason. The meeting took place on the 7th floor of H building. It was 90 min long.
+All of members were present. The meeting took place on the 7th floor of H building. It was 90 min long.
