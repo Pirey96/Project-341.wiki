@@ -14,8 +14,9 @@ Date: 2019-10-09 6:00pm
 
 ## Next meeting plan:
 Date: 2019-10-15
+
 Topic: 
-- Break user story 3 down into tasks.
+- Start user story 3 implementation, task assignment.
 
 #### Team Review
 Four of members were present, one absent because of personal reason. The meeting took place on the 7th floor of H building. It was 120 min long.
