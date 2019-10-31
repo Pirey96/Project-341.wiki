@@ -2,7 +2,7 @@
 ## Outcome
 - Finished creating channels.
 - Finished chat in channels.
-- Fix issue 23.
+- Fix issue 26.
 - Perfect documentation.
 
 ## Next meeting plan:
