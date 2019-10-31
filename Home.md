@@ -9,3 +9,4 @@
  - [Meeting 5](https://github.com/Pirey96/Project-341/wiki/Meeting-5)
  - [Meeting 6](https://github.com/Pirey96/Project-341/wiki/Meeting-6)
  - [Meeting 7](https://github.com/Pirey96/Project-341/wiki/Meeting-7)
+ - [Meeting 8](https://github.com/Pirey96/Project-341/wiki/Meeting-8)
