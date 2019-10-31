@@ -12,7 +12,7 @@ Date: 2019-10-09 6:00pm
 - Perfect documentation.
 
 ## Next meeting plan:
-Date: 2019-10-15
+Date: 2019-10-18
 
 Topic: 
 - Start user story 3 implementation, task assignment.
