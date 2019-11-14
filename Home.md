@@ -1,5 +1,7 @@
 - [How to use git and github in our project](https://github.com/Pirey96/Project-341/wiki/How-to-use-git-and-github-in-our-project%3F)
 
+- [Coding Convention](https://google.github.io/styleguide/jsguide.html)
+
 ## Meetings History
 
  - [Meeting 1](https://github.com/Pirey96/Project-341/wiki/Meeting-1)
