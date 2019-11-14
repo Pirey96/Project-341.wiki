@@ -1,6 +1,7 @@
 - [How to use git and github in our project](https://github.com/Pirey96/Project-341/wiki/How-to-use-git-and-github-in-our-project%3F)
 
-- [Coding Convention](https://google.github.io/styleguide/jsguide.html)
+- [Google JavaScript Coding Convention](https://google.github.io/styleguide/jsguide.html)
+- [Airbnb React/JSX Coding Convention](https://github.com/airbnb/javascript/tree/master/react)
 
 ## Meetings History
 
