@@ -2,6 +2,7 @@
 
 - [Google JavaScript Coding Convention](https://google.github.io/styleguide/jsguide.html)
 - [Airbnb React/JSX Coding Convention](https://github.com/airbnb/javascript/tree/master/react)
+- [Acceptance tests](https://drive.google.com/open?id=1yNogT1_7QOZ_UxfPx4yA0_Iz9jSqjAba)
 
 ## Meetings History
 
