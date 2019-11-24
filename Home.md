@@ -6,7 +6,7 @@
 
 ## Rules and Docs
 
- - [Meeting 1](https://github.com/Pirey96/Project-341/wiki/Rules)
+ - [Risks & Story Points](https://github.com/Pirey96/Project-341/wiki/Risk-&-Story-points)
 
 ## Meetings History
 
