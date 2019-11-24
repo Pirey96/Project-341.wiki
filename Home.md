@@ -4,6 +4,8 @@
 - [Airbnb React/JSX Coding Convention](https://github.com/airbnb/javascript/tree/master/react)
 - [Acceptance tests](https://drive.google.com/open?id=1yNogT1_7QOZ_UxfPx4yA0_Iz9jSqjAba)
 
+## Rules and Docs
+
 ## Meetings History
 
  - [Meeting 1](https://github.com/Pirey96/Project-341/wiki/Meeting-1)
