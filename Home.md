@@ -6,6 +6,8 @@
 
 ## Rules and Docs
 
+ - [Meeting 1](https://github.com/Pirey96/Project-341/wiki/Rules)
+
 ## Meetings History
 
  - [Meeting 1](https://github.com/Pirey96/Project-341/wiki/Meeting-1)
